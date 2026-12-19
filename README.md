@@ -8,4 +8,4 @@ Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[MIT](LICENSE) © GIAMAT13
+[MIT](LICENSE) © giamatamat2013
