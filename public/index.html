@@ -1,6 +1,13 @@
 <!doctype html>
 <html lang="he" dir="rtl">
 <head>
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-5Q4JKMKM"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());
+// report every click: which element and where
+addEventListener('click',e=>{const t=e.target.closest('button,a,[id],[class]')||e.target;
+gtag('event','game_click',{target_id:t.id||'',target_class:String(t.className||'').slice(0,60),target_text:(t.textContent||'').trim().slice(0,40),x:Math.round(e.clientX),y:Math.round(e.clientY)})},true);
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>המשחק הכי גרוע בעולם — עם באגים</title>
