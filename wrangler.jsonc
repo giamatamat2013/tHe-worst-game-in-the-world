@@ -1,0 +1,3 @@
+{ "name": "the-worst-game-in-the-world", "compatibility_date": "2026-12-19",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "wurst-geme-lul.tamat.giamat13.com", "custom_domain": true }] }
